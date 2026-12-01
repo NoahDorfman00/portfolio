@@ -886,6 +886,66 @@
                     "label": "Remote holder"
                 }
             ]
+        },
+        {
+            "slug": "brothers-sink-caddy",
+            "title": "Brother's sink caddy",
+            "description": "A second sink caddy, fitted to my brother's sink: an L-shaped draining tray with a drip skirt over the sink edge, and a removable platform with recesses for a sponge, a hand-soap bottle, and a dish-soap bottle. The platform drains into the tray and the tray drains into the sink.",
+            "date": "2026-11-24",
+            "dateKind": "designed",
+            "material": "PLA Matte, charcoal",
+            "printer": "Bambu Lab X2D",
+            "tags": [
+                "kitchen",
+                "organizer",
+                "functional"
+            ],
+            "model": "model.glb",
+            "units": "mm",
+            "poster": "poster.webp",
+            "cameraOrbit": "-30deg 62deg 100%",
+            "sizeMm": [
+                252.3,
+                135.2,
+                42.0
+            ],
+            "alt": "A charcoal two-part sink caddy: a low L-shaped tray with a drip skirt along part of the front, and a thick platform on top with a round recess, a slanted four-sided recess, and a smaller round recess",
+            "photos": [],
+            "iterations": [
+                {
+                    "label": "v1",
+                    "note": "One piece: a ribbed sponge tray next to a walled block for the two soaps, hand soap in front of dish soap. A single row did not fit, because the three items add up to 9.25 in before any walls and the space is 9.5 in wide."
+                },
+                {
+                    "label": "v2",
+                    "note": "Rebuilt as two parts like the first sink caddy: a tray with a sloped floor, a ledge and a 3 mm locating lip, and a drip skirt along the straight part of the sink edge, under a 3 mm plate carrying the holders. Posts in the spillway and a finger notch in the sponge ring were tried and removed."
+                },
+                {
+                    "label": "v3",
+                    "note": "The hand-soap pocket changed from a rounded rectangle to a parallelogram, 57.85 mm long, 49.54 mm deep and skewed 15°, measured from the cavity of a MakerWorld holder made for the same bottle, plus 0.75 mm of clearance per side."
+                },
+                {
+                    "label": "v4",
+                    "note": "The footprint became an L, with both soaps side by side along the backsplash and the dish soap behind the dish rack. At 296 mm it was too long for the 256 mm bed, so the plate was split in two."
+                },
+                {
+                    "label": "v5",
+                    "note": "The walled holders were replaced by one platform with three 18 mm recesses, so there are no gaps between holders to clean. The hand soap moved forward to the sink edge and the dish soap to the back corner, which brought the length back to 252 mm and the platform back to one piece."
+                }
+            ],
+            "scene": "scene.glb",
+            "scenePoster": "scene-poster.webp",
+            "sceneCameraOrbit": "-35deg 60deg 95%",
+            "stl": [
+                {
+                    "src": "stl/brothers-sink-caddy-tray.stl",
+                    "label": "Tray"
+                },
+                {
+                    "src": "stl/brothers-sink-caddy-platform.stl",
+                    "label": "Platform"
+                }
+            ]
         }
     ]
 }
