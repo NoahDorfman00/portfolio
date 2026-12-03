@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T02:50:15.094Z",
+  "generatedAt": "2026-12-03T07:38:00.396Z",
   "since": "2017-10-08T18:32:55Z",
   "publicRepos": 26,
   "lastCommit": {
     "repo": "portfolio",
     "repoUrl": "https://github.com/NoahDorfman00/portfolio",
-    "message": "Merge pull request #13 from NoahDorfman00/add-brothers-sink-caddy",
-    "url": "https://github.com/NoahDorfman00/portfolio/commit/07de8c97f1d53b9fec912fbd55fc129a8c9d62d6",
-    "date": "2026-12-01T21:41:50Z"
+    "message": "Update bio and experience: Flock role ended, open to new roles",
+    "url": "https://github.com/NoahDorfman00/portfolio/commit/6f32adcb1acf3b828ebc438f04bc44937e54aa73",
+    "date": "2026-12-02T22:38:50Z"
   },
   "active": [
     "portfolio",
@@ -21,14 +21,14 @@
       "name": "portfolio",
       "description": "Portfolio site, presenting past and current projects, contact information, and some other goodies.",
       "language": "HTML",
-      "pushedAt": "2026-12-01T21:41:50Z",
+      "pushedAt": "2026-12-02T22:38:50Z",
       "url": "https://github.com/NoahDorfman00/portfolio"
     },
     {
       "name": "liftbooksite",
       "description": null,
       "language": "JavaScript",
-      "pushedAt": "2026-12-01T05:37:02Z",
+      "pushedAt": "2026-12-02T16:22:48Z",
       "url": "https://github.com/NoahDorfman00/liftbooksite"
     },
     {
@@ -63,7 +63,7 @@
   "languages": [
     {
       "name": "HTML",
-      "pct": 18.6
+      "pct": 18.8
     },
     {
       "name": "TypeScript",
@@ -75,11 +75,11 @@
     },
     {
       "name": "JavaScript",
-      "pct": 14
+      "pct": 13.9
     },
     {
       "name": "C",
-      "pct": 13.6
+      "pct": 13.5
     },
     {
       "name": "Other",
