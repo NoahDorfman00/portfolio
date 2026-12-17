@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T21:10:03.027Z",
+  "generatedAt": "2026-12-17T06:00:02.256Z",
   "since": "2017-10-08T18:32:55Z",
   "publicRepos": 27,
   "lastCommit": {
     "repo": "starlink-sky-scan",
     "repoUrl": "https://github.com/NoahDorfman00/starlink-sky-scan",
-    "message": "Redraw the wordmark to the Starlink letter proportions",
-    "url": "https://github.com/NoahDorfman00/starlink-sky-scan/commit/b7ec578d6aabc7a35e6a9b676802736459d1e319",
-    "date": "2026-12-16T17:58:18Z"
+    "message": "Add social image, link preview tags and home-screen icon",
+    "url": "https://github.com/NoahDorfman00/starlink-sky-scan/commit/fc7b31413359e004d5b878a44cf726e474b61382",
+    "date": "2026-12-17T01:18:50Z"
   },
   "active": [
     "starlink-sky-scan",
@@ -22,7 +22,7 @@
       "name": "starlink-sky-scan",
       "description": "Trace your skyline with a phone to see how much of a Starlink dish's view is blocked",
       "language": "HTML",
-      "pushedAt": "2026-12-16T17:58:18Z",
+      "pushedAt": "2026-12-17T01:18:50Z",
       "url": "https://github.com/NoahDorfman00/starlink-sky-scan"
     },
     {
